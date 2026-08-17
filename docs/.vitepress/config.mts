@@ -53,7 +53,7 @@ export default defineConfig({
     sidebar: [
       {
         text: '空中厕所文档',
-        collapsed: true,
+        collapsed: false,
         base: '/poopsky/',
         link: '/',
         items: [
@@ -63,7 +63,17 @@ export default defineConfig({
             link: '/',
           },
           { text: '数据包', link: 'datapack' },
-          { text: 'KubeJS', link: 'kubejs' },
+          {
+            text: 'KubeJS',
+            collapsed: false,
+            base: '/poopsky/kubejs/',
+            link: '/',
+            items: [
+              { text: '苍蝇品种', link: 'fly-type' },
+              { text: '苍蝇配方', link: 'fly-recipes' },
+              { text: '模组配方', link: 'recipes' },
+            ],
+          },
         ],
       },
       {
