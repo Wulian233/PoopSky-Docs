@@ -1,6 +1,6 @@
-# VM汉化组文档站
+# 空中厕所文档站
 
-立即访问：https://docs.vmct-cn.top/
+立即访问：https://poop.vmct-cn.top/
 
 ## 📖 使用与部署
 
@@ -15,11 +15,11 @@ pnpm i
 开发预览：
 
 ```sh
-pnpm run docs:dev
+pnpm run dev
 ```
 
 构建：
 
 ```sh
-pnpm run docs:build
+pnpm run build
 ```

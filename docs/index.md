@@ -2,27 +2,27 @@
 layout: home
 
 hero:
-  name: 'VM Docs'
-  text: 'VM汉化组文档库'
-  tagline: 'VM汉化组知识库与技术文档中心'
+  name: '空中厕所文档'
+  text: '一切屎于脚下'
+  tagline: '空中厕所知识库与技术文档中心'
   image:
     src: /img/logo.png
     alt: Logo
 
 features:
-  - icon: 📚
-    title: 汉化准则
-    details: 普适汉化准则与地图汉化准则
-    link: /rule/index
-    linkText: 前往查看
   - icon: 🛠️
-    title: VMTU文档
-    details: VMTU相关配置文档
-    link: /vmtu/index
+    title: 空中厕所文档
+    details: 空中厕所相关配置文档
+    link: /poopsky/index
     linkText: 前往查看
   - icon: 📦
-    title: 整合包相关教程
-    details: 整合包相关实用教程与操作指南
-    link: /tutorial/modpack/index
+    title: KubeJS相关教程
+    details: 使用KubeJS代码添加新配方与苍蝇
+    link: /poopsky/kubejs
+    linkText: 前往查看
+  - icon: 📦
+    title: 数据包相关教程
+    details: 使用原版数据包添加新配方与苍蝇
+    link: /poopsky/datapack
     linkText: 前往查看
 ---

@@ -28,8 +28,8 @@ export default defineConfig({
     },
   },
   lang: 'zh-CN',
-  title: 'VM Docs',
-  description: 'VM 文档',
+  title: '空中厕所文档',
+  description: '空中厕所开发文档',
   themeConfig: {
     outlineTitle: '目录',
     sidebarMenuLabel: '菜单',
@@ -37,7 +37,7 @@ export default defineConfig({
     lastUpdatedText: '最后更新',
     docFooter: {
       prev: '上一页',
-      next: '下一页'
+      next: '下一页',
     },
     darkModeSwitchLabel: '主题',
     lightModeSwitchTitle: '切换到浅色模式',
@@ -45,73 +45,25 @@ export default defineConfig({
     langMenuLabel: '选择语言',
 
     logo: { src: '/img/logo.png' },
-    nav: [
-      { text: 'VMTU文档', link: '/vmtu/' },
-      { text: '汉化准则', link: '/rule/' },
-      {
-        text: '教程',
-        items: [
-          {
-            text: '整合包相关',
-            items: [
-              { text: '汉化补丁安装', link: '/tutorial/modpack/translation' },
-              { text: '服务端下载', link: '/tutorial/modpack/serverpack' },
-            ]
-          },
-        ],
-      },
-      { text: 'VM官网', link: 'https://vmct-cn.top/' },
-    ],
+    nav: [{ text: '空中厕所文档', link: '/poopsky/' }],
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/VM-Chinese-translate-group' },
-      { icon: 'bilibili', link: 'https://space.bilibili.com/2085089798' },
+      { icon: 'github', link: 'https://github.com/Altnoir/PoopSkyMod' },
+      { icon: 'bilibili', link: 'https://space.bilibili.com/256237451' },
     ],
     sidebar: [
       {
-        text: 'VMTU文档',
+        text: '空中厕所文档',
         collapsed: true,
-        base: '/vmtu/',
+        base: '/poopsky/',
         link: '/',
         items: [
           {
             text: '配置文件',
-            base: '/vmtu/configs/',
+            base: '/poopsky/configs/',
             link: '/',
-            items: [
-              { text: 'VM Metadata', link: 'metadata' },
-              { text: 'ModpackInfo', link: 'modpackinfo' },
-            ],
           },
-          { text: '语言', link: 'language' },
-          { text: '模组检测', link: 'mod-check' },
-          { text: '资源包', link: 'resourcepack' },
-          { text: '汉化更新检测', link: 'translation-update' },
-        ],
-      },
-      {
-        text: '汉化准则',
-        collapsed: true,
-        base: '/rule/',
-        link: '/',
-        items: [
-          { text: '普适汉化准则', link: 'common' },
-          { text: '地图汉化准则', link: 'map' },
-        ],
-      },
-      {
-        text: '教程',
-        collapsed: true,
-        base: '/tutorial/',
-        items: [
-          {
-            text: '整合包相关',
-            base: '/tutorial/modpack/',
-            link: '/',
-            items: [
-              { text: '汉化补丁安装', link: 'translation' },
-              { text: '服务端下载', link: 'serverpack' },
-            ]
-          },
+          { text: '数据包', link: 'datapack' },
+          { text: 'KubeJS', link: 'kubejs' },
         ],
       },
       {
@@ -120,138 +72,11 @@ export default defineConfig({
         base: '/example/',
         link: '/',
         items: [
-          { text: '运行时 API 示例', link: 'api' },
           { text: '特有组件示例', link: 'component' },
           { text: 'Markdown 示例', link: 'markdown' },
         ],
       },
     ],
-    search: {
-      provider: 'algolia',
-      options: {
-        appId: 'TTUZ1AK1BJ',
-        apiKey: '079af68ecd924c327b5ee9591e0dd829',
-        indexName: 'VM-Docs',
-        translations: {
-          button: {
-            buttonText: '搜索',
-            buttonAriaLabel: '搜索',
-          },
-          modal: {
-            searchBox: {
-              clearButtonTitle: '清除',
-              clearButtonAriaLabel: '清除查询',
-              closeButtonText: '关闭',
-              closeButtonAriaLabel: '关闭',
-              placeholderText: '搜索文档',
-              placeholderTextAskAi: '再问一个问题...',
-              placeholderTextAskAiStreaming: '正在回答...',
-              searchInputLabel: '搜索',
-              backToKeywordSearchButtonText: '返回关键词搜索',
-              backToKeywordSearchButtonAriaLabel: '返回关键词搜索',
-              newConversationPlaceholder: '提问',
-              conversationHistoryTitle: '我的对话历史',
-              startNewConversationText: '开始新的对话',
-              viewConversationHistoryText: '对话历史',
-              threadDepthErrorPlaceholder: '对话已达上限',
-            },
-            footer: {
-              selectText: '选择',
-              submitQuestionText: '提交问题',
-              selectKeyAriaLabel: '回车键',
-              navigateText: '导航',
-              navigateUpKeyAriaLabel: '向上箭头',
-              navigateDownKeyAriaLabel: '向下箭头',
-              closeText: '关闭',
-              backToSearchText: '返回搜索',
-              closeKeyAriaLabel: 'Esc 键',
-              poweredByText: '由Algolia DocSearch提供支持',
-            },
-            errorScreen: {
-              titleText: '无法获取结果',
-              helpText: '你可能需要检查网络连接。',
-            },
-            startScreen: {
-              recentSearchesTitle: '最近',
-              noRecentSearchesText: '暂无最近搜索',
-              saveRecentSearchButtonTitle: '保存此搜索',
-              removeRecentSearchButtonTitle: '从历史记录中移除此搜索',
-              favoriteSearchesTitle: '收藏',
-              removeFavoriteSearchButtonTitle: '从收藏中移除此搜索',
-              recentConversationsTitle: '最近对话',
-              removeRecentConversationButtonTitle: '从历史记录中移除此对话',
-            },
-            noResultsScreen: {
-              noResultsText: '未找到相关结果',
-              suggestedQueryText: '尝试搜索',
-              reportMissingResultsText: '认为此查询应该有结果？',
-              reportMissingResultsLinkText: '告诉我们。',
-            },
-          },
-        },
-        locales: {
-          zh: {
-            translations: {
-              button: {
-                buttonText: '搜索',
-                buttonAriaLabel: '搜索',
-              },
-              modal: {
-                searchBox: {
-                  clearButtonTitle: '清除',
-                  clearButtonAriaLabel: '清除查询',
-                  closeButtonText: '关闭',
-                  closeButtonAriaLabel: '关闭',
-                  placeholderText: '搜索文档',
-                  placeholderTextAskAi: '再问一个问题...',
-                  placeholderTextAskAiStreaming: '正在回答...',
-                  searchInputLabel: '搜索',
-                  backToKeywordSearchButtonText: '返回关键词搜索',
-                  backToKeywordSearchButtonAriaLabel: '返回关键词搜索',
-                  newConversationPlaceholder: '提问',
-                  conversationHistoryTitle: '我的对话历史',
-                  startNewConversationText: '开始新的对话',
-                  viewConversationHistoryText: '对话历史',
-                  threadDepthErrorPlaceholder: '对话已达上限',
-                },
-                footer: {
-                  selectText: '选择',
-                  submitQuestionText: '提交问题',
-                  selectKeyAriaLabel: '回车键',
-                  navigateText: '导航',
-                  navigateUpKeyAriaLabel: '向上箭头',
-                  navigateDownKeyAriaLabel: '向下箭头',
-                  closeText: '关闭',
-                  backToSearchText: '返回搜索',
-                  closeKeyAriaLabel: 'Esc 键',
-                  poweredByText: '由Algolia DocSearch提供支持',
-                },
-                errorScreen: {
-                  titleText: '无法获取结果',
-                  helpText: '你可能需要检查网络连接。',
-                },
-                startScreen: {
-                  recentSearchesTitle: '最近',
-                  noRecentSearchesText: '暂无最近搜索',
-                  saveRecentSearchButtonTitle: '保存此搜索',
-                  removeRecentSearchButtonTitle: '从历史记录中移除此搜索',
-                  favoriteSearchesTitle: '收藏',
-                  removeFavoriteSearchButtonTitle: '从收藏中移除此搜索',
-                  recentConversationsTitle: '最近对话',
-                  removeRecentConversationButtonTitle: '从历史记录中移除此对话',
-                },
-                noResultsScreen: {
-                  noResultsText: '未找到相关结果',
-                  suggestedQueryText: '尝试搜索',
-                  reportMissingResultsText: '认为此查询应该有结果？',
-                  reportMissingResultsLinkText: '告诉我们。',
-                },
-              },
-            },
-          },
-        },
-      },
-    },
   },
   markdown: {
     config: (md) => {

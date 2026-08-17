@@ -1,17 +1,17 @@
 /* Acrylic navigation bar */
 :root {
-  --vm-nav-acrylic-bg: rgba(255, 255, 255, 0.72);
-  --vm-nav-acrylic-border: rgba(17, 24, 39, 0.08);
+  --ps-nav-acrylic-bg: rgba(255, 255, 255, 0.72);
+  --ps-nav-acrylic-border: rgba(17, 24, 39, 0.08);
 }
 
 .dark {
-  --vm-nav-acrylic-bg: rgba(27, 27, 31, 0.7);
-  --vm-nav-acrylic-border: rgba(255, 255, 255, 0.1);
+  --ps-nav-acrylic-bg: rgba(27, 27, 31, 0.7);
+  --ps-nav-acrylic-border: rgba(255, 255, 255, 0.1);
 }
 
 .VPNavBar {
-  background-color: var(--vm-nav-acrylic-bg) !important;
-  border-bottom: 1px solid var(--vm-nav-acrylic-border);
+  background-color: var(--ps-nav-acrylic-bg) !important;
+  border-bottom: 1px solid var(--ps-nav-acrylic-border);
   -webkit-backdrop-filter: saturate(180%) blur(18px);
   backdrop-filter: saturate(180%) blur(18px);
 }
@@ -35,10 +35,10 @@
 
 @supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
   :root {
-    --vm-nav-acrylic-bg: rgba(255, 255, 255, 0.96);
+    --ps-nav-acrylic-bg: rgba(255, 255, 255, 0.96);
   }
 
   .dark {
-    --vm-nav-acrylic-bg: rgba(27, 27, 31, 0.96);
+    --ps-nav-acrylic-bg: rgba(27, 27, 31, 0.96);
   }
 }

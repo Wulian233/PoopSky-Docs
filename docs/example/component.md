@@ -6,9 +6,6 @@ outline: deep
 
 # 特有组件示例 <Badge type="danger" text="Alpha" />
 
-> [!WARNING] 🚧警告🚧
-> 本页面所有控件均处于WIP状态，随时可能进行破坏性更改
-
 ## `LinkCard` 示例
 
 ### `LargeLinkCard` 示例
@@ -23,19 +20,19 @@ outline: deep
 #### ImageIcon
 
 :::demo ImageIcon
-<LargeLinkCard title="VMTU" desc="图片图标示例" href="/vmtu/index" iconSrc="/img/example/icon.png" />
+<LargeLinkCard title="空中厕所" desc="图片图标示例" href="/poopsky/index" iconSrc="/img/logo.png" />
 :::
 
 #### IconifyIcon
 
 :::demo IconifyIcon示例
-<LargeLinkCard title="Modrinth" desc="Iconify图标示例" href="https://modrinth.com/mod/vmupdate" iconify="simple-icons:modrinth" iconifyColor="#60e499" :external="true" />
+<LargeLinkCard title="Modrinth" desc="Iconify图标示例" href="https://modrinth.com/mod/poopsky" iconify="simple-icons:modrinth" iconifyColor="#60e499" :external="true" />
 :::
 
 #### WithoutDesc
 
 :::demo WithoutDesc示例
-<LargeLinkCard title="Github (VMTUCore)" href="https://github.com/VM-Chinese-translate-group/VMTUCore" iconify="simple-icons:github" :external="true"/>
+<LargeLinkCard title="Github" href="https://github.com/Altnoir/PoopSkyMod" iconify="simple-icons:github" :external="true"/>
 :::
 
 ### `MediumLinkCard` 示例
@@ -44,26 +41,26 @@ outline: deep
 
 :::demo EmojiTextIcon示例
 <MediumLinkCard title="FAQ" href="/guide/faq" icon="❓" />
-<MediumLinkCard title="VMTU" href="/vmtu/index" icon="🧭" />
+<MediumLinkCard title="空中厕所" href="/poopsky/index" icon="🧭" />
 <MediumLinkCard title="Vue 官网" href="https://vuejs.org/" icon="🟢" :external="true" />
 :::
 
 #### ImageIcon
 
 :::demo ImageIcon示例
-<MediumLinkCard title="VMTU" href="/vmtu/index" iconSrc="/img/example/icon.png" />
+<MediumLinkCard title="空中厕所" href="/poopsky/index" iconSrc="/img/logo.png" />
 :::
 
 #### IconifyIcon
 
 :::demo IconifyIcon示例
-<MediumLinkCard title="Modrinth" href="https://modrinth.com/mod/vmupdate" iconify="simple-icons:modrinth" iconifyColor="#60e499" :external="true" />
+<MediumLinkCard title="Modrinth" href="https://modrinth.com/mod/poopsky" iconify="simple-icons:modrinth" iconifyColor="#60e499" :external="true" />
 :::
 
 #### WithDesc
 
 :::demo WithDesc示例
-<MediumLinkCard title="Github" desc="VMTUCore" href="https://github.com/VM-Chinese-translate-group/VMTUCore" iconify="simple-icons:github" :external="true"/>
+<MediumLinkCard title="Github" desc="空中厕所" href="https://github.com/Altnoir/PoopSkyMod" iconify="simple-icons:github" :external="true"/>
 :::
 
 ### `MiniLinkCard` 示例
@@ -72,20 +69,20 @@ outline: deep
 
 :::demo EmojiTextIcon示例
 <MiniLinkCard title="FAQ" href="/guide/faq" icon="❓" />
-<MiniLinkCard title="VMTU" href="/vmtu/index" icon="🧭" />
+<MiniLinkCard title="空中厕所" href="/poopsky/index" icon="🧭" />
 <MiniLinkCard title="Vue 官网" href="https://vuejs.org/" icon="🟢" :external="true" />
 :::
 
 #### ImageIcon
 
 :::demo ImageIcon示例
-<MiniLinkCard title="VMTU" href="/vmtu/index" iconSrc="/img/example/icon.png" />
+<MiniLinkCard title="空中厕所" href="/poopsky/index" iconSrc="/img/example/icon.png" />
 :::
 
 #### IconifyIcon
 
 :::demo IconifyIcon示例
-<MiniLinkCard title="Modrinth" href="https://modrinth.com/mod/vmupdate" iconify="simple-icons:modrinth" iconifyColor="#60e499" :external="true"/>
+<MiniLinkCard title="Modrinth" href="https://modrinth.com/mod/poopsky" iconify="simple-icons:modrinth" iconifyColor="#60e499" :external="true"/>
 :::
 
 ## `FileTree` 示例
