@@ -58,6 +58,11 @@ export default defineConfig({
         link: '/',
         items: [
           {
+            text: '更新日志',
+            base: '/poopsky/changelog/',
+            link: '/',
+          },
+          {
             text: '配置文件',
             base: '/poopsky/configs/',
             link: '/',

@@ -20,7 +20,7 @@ features:
     details: 使用KubeJS代码添加新配方与苍蝇
     link: /poopsky/kubejs
     linkText: 前往查看
-  - icon: 📦
+  - icon: 💡
     title: 数据包相关教程
     details: 使用原版数据包添加新配方与苍蝇
     link: /poopsky/datapack
