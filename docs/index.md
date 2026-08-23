@@ -12,17 +12,17 @@ hero:
 features:
   - icon: 🛠️
     title: 空中厕所文档
-    details: 空中厕所相关配置文档
+    details: 查看版本支持、配置项和更新日志
     link: /poopsky/index
     linkText: 前往查看
   - icon: 📦
-    title: KubeJS相关教程
-    details: 使用KubeJS代码添加新配方与苍蝇
+    title: KubeJS 教程
+    details: 用脚本添加苍蝇、配方和扭蛋生物
     link: /poopsky/kubejs
     linkText: 前往查看
   - icon: 💡
-    title: 数据包相关教程
-    details: 使用原版数据包添加新配方与苍蝇
+    title: 数据包
+    details: 数据包相关说明与教程
     link: /poopsky/datapack
     linkText: 前往查看
 ---

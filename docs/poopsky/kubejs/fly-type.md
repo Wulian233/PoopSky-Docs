@@ -6,15 +6,9 @@ outline: deep
 
 # 自定义苍蝇品种
 
-PoopSky 可以通过 KubeJS 添加新的苍蝇品种。
+这页用于添加新的苍蝇品种，并设置它在物品栏中的名称和贴图。
 
-苍蝇注册脚本放在：
-
-```text
-kubejs/startup_scripts/
-```
-
-例如新建：
+脚本必须放在 `kubejs/startup_scripts/`。例如新建下面这个文件：
 
 ```text
 kubejs/startup_scripts/poopsky_fly_types.js
@@ -30,9 +24,7 @@ PoopSkyStartupEvents.flytype(event => {
 })
 ```
 
-这样就已经注册完成了。
-
-PoopSky 会自动处理：
+这样就添加好一只苍蝇了。PoopSky 会自动创建并处理：
 
 - 苍蝇品种
 - 创造模式物品
@@ -40,12 +32,10 @@ PoopSky 会自动处理：
 - 默认名称
 - 苍蝇桶和繁育箱识别
 
-不需要另外注册物品或添加标签。
+不需要再注册物品，也不需要手动加标签。
 
 ::: warning
-苍蝇 ID 不能和已有品种重复。
-
-例如已经存在 `red`，就不能再次注册：
+ID 不能与已有品种重复。例如 `red` 已经存在，不能再次注册它：
 
 ```javascript
 event.register('red')
@@ -63,29 +53,23 @@ PoopSkyStartupEvents.flytype(event => {
 })
 ```
 
-如果不写 `.name()`，PoopSky 会根据 ID 自动生成名称。
+不写 `.name()` 时，模组会根据 ID 自动生成名称。
 
 ## 设置贴图
 
-默认情况下，苍蝇会使用：
+默认会使用以下资源路径作为贴图：
 
 ```text
 poopsky:item/fly_<id>
 ```
 
-所以：
+例如注册 `apple` 后，模组会查找：
 
 ```javascript
 event.register('apple')
 ```
 
-默认会寻找：
-
-```text
-poopsky:item/fly_apple
-```
-
-贴图文件放在：
+对应的图片文件应放在：
 
 ```text
 kubejs/assets/poopsky/textures/item/fly_apple.png
@@ -130,9 +114,7 @@ kubejs/assets/poopsky/textures/item/fly_apple.png
 
 ## 使用已有贴图
 
-也可以通过 `.texture()` 指定其他资源里的贴图。
-
-例如直接使用原版苹果：
+也可以用 `.texture()` 指定已有资源。例如直接使用原版苹果的贴图：
 
 ```javascript
 PoopSkyStartupEvents.flytype(event => {
@@ -142,7 +124,7 @@ PoopSkyStartupEvents.flytype(event => {
 })
 ```
 
-`.texture()` 填写的是资源路径，不是图片文件路径，所以不要写：
+`.texture()` 接受的是资源路径，不是文件路径。因此不要写：
 
 ```text
 textures/item/apple.png
@@ -171,9 +153,7 @@ PoopSkyStartupEvents.flytype(event => {
 | `.name('名称')` | 设置苍蝇显示名称 | 根据 ID 自动生成 |
 | `.texture('资源路径')` | 设置苍蝇物品贴图 | `poopsky:item/fly_<id>` |
 
-两个方法都可以省略。
-
-最简单的写法只有：
+两个方法都可省略；最简单的写法就是：
 
 ```javascript
 PoopSkyStartupEvents.flytype(event => {

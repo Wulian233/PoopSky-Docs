@@ -1,6 +1,17 @@
 # 配置文件
 
-poopsky-client.toml
+配置文件位于 Minecraft 实例的 `config` 文件夹。修改后请重启游戏或服务器。
+
+## 客户端配置
+
+文件：`config/poopsky-client.toml`
+
+| 配置项 | 默认值 | 作用 |
+| --- | --- | --- |
+| `introAnimation` | `true` | 第一次进入空中厕所世界时播放开场动画 |
+| `endAnimation` | `true` | 第一次通过末地厕所进入末地时播放动画 |
+| `introText` | `"poopsky"` | 开场动画显示的文字 |
+| `introYear` | `"2026"` | 开场动画显示的数字 |
 
 ```toml
 #Whether to play the intro animation when entering a PoopSky world for the first time
@@ -12,7 +23,22 @@ introYear = "2026"
 ```
 
 
-poopsky-common.toml
+## 通用配置
+
+文件：`config/poopsky-common.toml`
+
+| 配置项 | 默认值 | 作用 |
+| --- | --- | --- |
+| `world.setPoopskyDefault` | `true` | 将服务端默认世界类型设为空中厕所 |
+| `world.voidNetherGeneration` | `true` | 让下界也使用虚空生成 |
+| `world.spawnToiletMode` | `"WOODEN_TOILET"` | 选择出生点厕所 |
+| `world.desperateWorld` | `false` | 启用绝望的世界；可能影响性能 |
+| `world.lavaFluid` | `true` | 关闭地下熔岩湖 |
+| `crafting.compooperCrafting` | `false` | 关闭用木棍合成时消耗液体的规则 |
+| `trades.plugTrades` | `false` | 关闭马桶搋子交易 |
+| `trades.upgradeTemplate` | `false` | 关闭升级模板交易 |
+| `timeStop.unlimitedFreeze` | `false` | 启用无限时停 |
+| `timeStop.freezeFilter` | `true` | 关闭时停滤镜 |
 
 ```toml
 [world]
@@ -28,8 +54,6 @@ poopsky-common.toml
 	desperateWorld = false
 	#Whether to Disable the underground lava lake
 	lavaFluid = true
-	#Whether strongholds should generate in PoopSky worlds
-	strongholdGeneration = true
 
 [crafting]
 	#Whether to Disable the consumption of liquid when sticks crafting

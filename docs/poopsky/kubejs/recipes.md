@@ -6,15 +6,9 @@ outline: deep
 
 # 模组配方
 
-PoopSky 为 KubeJS 提供了自己的配方类型。
+PoopSky 为 KubeJS 提供了几种自定义配方接口。这些脚本都放在 `kubejs/server_scripts/`。
 
-这些配方都写在：
-
-```text
-kubejs/server_scripts/
-```
-
-基本格式：
+基本结构如下：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -22,7 +16,7 @@ ServerEvents.recipes(event => {
 })
 ```
 
-如果要写很多 PoopSky 配方，可以先保存：
+如果同一个文件里要写多条 PoopSky 配方，可以先取一个简短变量：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -32,11 +26,11 @@ ServerEvents.recipes(event => {
 })
 ```
 
-下面的示例都会使用 `poopsky`。
+下文的示例都会使用 `poopsky`。
 
 ## 筛网
 
-添加筛网配方：
+下面给筛网添加一条配方：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -53,11 +47,11 @@ ServerEvents.recipes(event => {
 })
 ```
 
-表示筛沙砾时：
+筛沙砾时：
 
 - `50%` 概率获得铁锭
 - `25%` 概率获得燧石
-- 处理时间为 `100`
+- 处理时间是 `100` tick
 
 格式：
 
@@ -69,13 +63,7 @@ poopsky.sieve(
 )
 ```
 
-`processingTime` 可以省略，默认是：
-
-```text
-200
-```
-
-例如：
+`processingTime` 可以省略，默认是 `200` tick。例如：
 
 ```javascript
 poopsky.sieve(
@@ -88,7 +76,7 @@ poopsky.sieve(
 
 ## 苍蝇桶
 
-给苍蝇添加苍蝇桶产物：
+下面为 ID 为 `red` 的苍蝇添加苍蝇桶产物：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -101,22 +89,16 @@ ServerEvents.recipes(event => {
 })
 ```
 
-第一个参数是苍蝇品种 ID：
-
-```text
-red
-```
-
-第二个参数是产物：
+第一个参数是苍蝇品种 ID，第二个参数是产物：
 
 ```javascript
 Item.of('minecraft:redstone', 2)
 ```
 
-也就是两个红石。
+这里的产物是两个红石。
 
 ::: tip
-如果是在给自己注册的苍蝇添加产物，通常使用：
+给自己注册的苍蝇添加产物时，通常使用：
 
 ```javascript
 .flyBarrel()
@@ -129,7 +111,7 @@ Item.of('minecraft:redstone', 2)
 
 ## 繁育箱
 
-添加繁育配方：
+下面添加一条繁育配方：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -144,13 +126,13 @@ ServerEvents.recipes(event => {
 })
 ```
 
-表示：
+结果为：
 
 ```text
 red + blue → purple
 ```
 
-成功概率为 `20%`。
+成功率为 `20%`。
 
 格式：
 
@@ -163,15 +145,11 @@ poopsky.breeding_chest(
 )
 ```
 
-最后的概率可以省略，默认：
-
-```text
-0.2
-```
+最后的概率可以省略，默认值为 `0.2`。
 
 ## POP 爆炸转化
 
-添加 POP 爆炸转化配方：
+下面添加一条 POP 爆炸转化配方：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -195,11 +173,11 @@ poopsky.pop_explosion(
 )
 ```
 
-输出可以是方块，也可以是物品。
+输出可以是方块，也可以是物品；`amount` 是数量。
 
 ## 肛气冲压
 
-添加肛气冲压配方：
+下面添加一条肛气冲压配方：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -225,7 +203,7 @@ poopsky.anal_pressing(
 )
 ```
 
-参数分别是：
+参数说明：
 
 | 参数 | 作用 |
 | --- | --- |
@@ -236,7 +214,7 @@ poopsky.anal_pressing(
 
 ## 堆肥
 
-添加堆肥配方：
+下面添加一条堆肥配方：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -260,7 +238,7 @@ poopsky.compooper(
 )
 ```
 
-参数分别是：
+参数说明：
 
 | 参数 | 作用 |
 | --- | --- |
@@ -270,7 +248,7 @@ poopsky.compooper(
 
 ## 完整示例
 
-可以把所有配方写在同一个文件中：
+可以把多条配方放进同一个文件：
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -320,23 +298,17 @@ ServerEvents.recipes(event => {
 
 ## 热重载
 
-这些配方都属于：
-
-```text
-kubejs/server_scripts/
-```
-
-修改后执行：
+这些配方都属于服务端脚本。修改后执行：
 
 ```text
 /reload
 ```
 
-即可重新加载。
+即可生效。
 
 ## 目前的限制
 
-`toilet_shaped` 暂时没有提供：
+`toilet_shaped` 暂未提供：
 
 ```javascript
 event.recipes.poopsky
@@ -344,7 +316,7 @@ event.recipes.poopsky
 
 形式的 KubeJS 配方接口。
 
-其他已经提供接口的配方可以直接按照本页写法添加。
+其他已提供接口的配方都可以按本页方式添加。
 
 <MediumLinkCard
   title="苍蝇品种"

@@ -3,7 +3,7 @@
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
-    "format": "prettier --write docs/",
+    "format": "prettier --write docs/poopsky",
     "upgrade-deps": "taze patch -I"
   },
   "packageManager": "pnpm@11.22.0",

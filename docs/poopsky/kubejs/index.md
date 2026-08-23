@@ -6,13 +6,16 @@ outline: deep
 
 # KubeJS
 
-PoopSky 支持通过 KubeJS 添加**苍蝇品种、苍蝇配方和模组配方**。
+想改 PoopSky 的内容，又不想写模组代码时，可以用 KubeJS。这里可以自定义苍蝇、苍蝇配方、扭蛋会抽到的生物，以及模组的机器配方。
 
-<LargeLinkCard title="自定义苍蝇" desc="添加苍蝇、名称和贴图" href="fly-type" icon="🪰" />
+<LargeLinkCard title="自定义苍蝇" href="fly-type" icon="🪰" />
 <MediumLinkCard title="苍蝇配方" href="fly-recipes" icon="🧬" />
+<MediumLinkCard title="扭蛋生物" href="gachapon-mob" icon="🎲" />
 <MediumLinkCard title="模组配方" href="recipes" icon="⚙️" />
 
-## 文件位置
+## 脚本放哪里
+
+KubeJS 会按目录在不同时间加载脚本。放错目录时，代码通常不会按预期生效。
 
 <FileTree title="KubeJS" :items="[
   {
@@ -31,6 +34,7 @@ PoopSky 支持通过 KubeJS 添加**苍蝇品种、苍蝇配方和模组配方**
         type: 'folder',
         children: [
           { name: 'poopsky_fly_recipes.js', type: 'file' },
+          { name: 'poopsky_gachapon_mobs.js', type: 'file' },
           { name: 'poopsky_recipes.js', type: 'file' }
         ]
       },
@@ -47,11 +51,11 @@ PoopSky 支持通过 KubeJS 添加**苍蝇品种、苍蝇配方和模组配方**
 
 :::stepper
 @tab 苍蝇品种
-放在 `startup_scripts`，修改后重启游戏。
+放在 `startup_scripts`。修改后需要重启游戏。
 
-@tab 配方
-放在 `server_scripts`，修改后执行 `/reload`。
+@tab 配方和标签
+放在 `server_scripts`。修改后在游戏内执行 `/reload`，或重启服务器。
 
 @tab 贴图
-放在 `assets`，修改后可使用 `F3 + T`。
+放在 `assets`。修改后按 `F3 + T` 刷新资源。
 :::

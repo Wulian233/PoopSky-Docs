@@ -76,6 +76,7 @@ export default defineConfig({
             items: [
               { text: '苍蝇品种', link: 'fly-type' },
               { text: '苍蝇配方', link: 'fly-recipes' },
+              { text: '扭蛋生物', link: 'gachapon-mob' },
               { text: '模组配方', link: 'recipes' },
             ],
           },
