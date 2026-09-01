@@ -6,7 +6,7 @@
     "format": "prettier --write docs/poopsky",
     "upgrade-deps": "taze patch -I"
   },
-  "packageManager": "pnpm@11.22.0",
+  "packageManager": "pnpm@11.25.0",
   "devDependencies": {
     "@iconify/vue": "^5.0.1",
     "@nolebase/markdown-it-bi-directional-links": "^2.18.2",
@@ -20,10 +20,10 @@
   "dependencies": {
     "@miletorix/vitepress-back-to-top-button": "^1.0.3",
     "@miletorix/vitepress-image-group": "^1.1.5",
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.4.0",
     "markdown-it": "14.3.0",
     "markdown-it-abbr": "^2.0.0",
     "markdown-it-footnote": "^4.0.0",
-    "vue-router": "^5.2.0"
+    "vue-router": "^5.3.0"
   }
 }

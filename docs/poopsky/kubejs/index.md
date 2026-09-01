@@ -6,11 +6,12 @@ outline: deep
 
 # KubeJS
 
-想改 PoopSky 的内容，又不想写模组代码时，可以用 KubeJS。这里可以自定义苍蝇、苍蝇配方、扭蛋会抽到的生物，以及模组的机器配方。
+想改 PoopSky 的内容，又不想写模组代码时，可以用 KubeJS。这里可以自定义苍蝇、苍蝇配方、扭蛋会抽到的生物、弹幕游戏 Boss，以及模组的机器配方。
 
 <LargeLinkCard title="自定义苍蝇" href="fly-type" icon="🪰" />
 <MediumLinkCard title="苍蝇配方" href="fly-recipes" icon="🧬" />
 <MediumLinkCard title="扭蛋生物" href="gachapon-mob" icon="🎲" />
+<MediumLinkCard title="弹幕游戏 Boss" href="danmaku-boss" icon="🔴" />
 <MediumLinkCard title="模组配方" href="recipes" icon="⚙️" />
 
 ## 脚本放哪里
@@ -35,6 +36,7 @@ KubeJS 会按目录在不同时间加载脚本。放错目录时，代码通常�
         children: [
           { name: 'poopsky_fly_recipes.js', type: 'file' },
           { name: 'poopsky_gachapon_mobs.js', type: 'file' },
+          { name: 'poopsky_danmaku_bosses.js', type: 'file' },
           { name: 'poopsky_recipes.js', type: 'file' }
         ]
       },
