@@ -5,7 +5,7 @@
 ![空中厕所](/img/title.png)
 
 > [!IMPORTANT] 重要提示
-> 本文档所有内容基于空中厕所最新版 2.2.0 编写。
+> 本文档所有内容基于空中厕所最新版 2.3-hotfix1 编写。
 
 <MediumLinkCard title="Github" desc="代码仓库" href="https://github.com/Altnoir/PoopSkyMod" iconify="simple-icons:github" :external="true"/>
 <MediumLinkCard title="CurseForge" href="https://www.curseforge.com/minecraft/mc-mods/poopsky" iconify="simple-icons:curseforge" iconifyColor="#f1693c" :external="true"/>
@@ -14,7 +14,10 @@
 
 ## 版本支持情况
 
-本模组支持 NeoForge 和 Fabric 加载器。Fabric 版需要 Forge Config API Port 作为前置。
+本模组支持 NeoForge 和 Fabric 加载器。
+
+Fabric 版需要 Forge Config API Port 作为前置。
+NeoForge 2.3以上版本需要 [AbyssLib](https://www.curseforge.com/minecraft/mc-mods/abysslib) 作为前置。
 
 | 游戏版本 | Forge | NeoForge | Fabric |
 | --- | --- | --- | --- |
@@ -23,7 +26,7 @@
 | 1.20.1- | 无支持计划 | 无支持计划 | 无支持计划 |
 
 注: Fabric 版本不再更新，仅跟进到 2.1.4 版本内容。
-注: 26.1.2 版本正在开发中，预计未来发布，届时内容同步至 2.1.3 版本。
+注: 26.1.2 版本正在开发中，预计未来发布。
 
 ## 开发人员
 

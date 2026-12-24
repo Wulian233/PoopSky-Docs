@@ -34,8 +34,8 @@ introYear = "2026"
 | `world.spawnToiletMode` | `"WOODEN_TOILET"` | 选择出生点厕所 |
 | `world.desperateWorld` | `false` | 启用绝望的世界；可能影响性能 |
 | `world.lavaFluid` | `true` | 关闭地下熔岩湖 |
+| `world.generatePoopIslands` | `true` | 是否生成屎莱姆空岛，包括出生点附近的保底空岛 |
 | `crafting.compooperCrafting` | `false` | 关闭用木棍合成时消耗液体的规则 |
-| `trades.plugTrades` | `false` | 关闭马桶搋子交易 |
 | `trades.upgradeTemplate` | `false` | 关闭升级模板交易 |
 | `timeStop.unlimitedFreeze` | `false` | 启用无限时停 |
 | `timeStop.freezeFilter` | `true` | 关闭时停滤镜 |
@@ -54,14 +54,14 @@ introYear = "2026"
 	desperateWorld = false
 	#Whether to Disable the underground lava lake
 	lavaFluid = true
+	#Whether to generate poop islands, including the guaranteed spawn island.
+	generatePoopIslands = true
 
 [crafting]
 	#Whether to Disable the consumption of liquid when sticks crafting
 	compooperCrafting = false
 
 [trades]
-	#Whether to Disable the plug trades
-	plugTrades = false
 	#Whether to Disable the upgrade template trades
 	upgradeTemplate = false
 
