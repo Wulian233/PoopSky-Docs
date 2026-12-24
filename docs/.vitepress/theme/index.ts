@@ -14,13 +14,8 @@ import { NolebaseInlineLinkPreviewPlugin } from '@nolebase/vitepress-plugin-inli
 // @ts-ignore
 import '@nolebase/vitepress-plugin-inline-link-preview/client/style.css'
 
-import BackToTopButton from '@miletorix/vitepress-back-to-top-button'
 // @ts-ignore
-import '@miletorix/vitepress-back-to-top-button/style.css'
-
-import { ImageGroup } from '@miletorix/vitepress-image-group'
-// @ts-ignore
-import '@miletorix/vitepress-image-group/style.css'
+import BackToTopButton from './components/BackToTopButton.vue'
 
 // @ts-ignore
 import LargeLinkCard from './components/LargeLinkCard.vue'
@@ -55,6 +50,7 @@ export default {
       'nav-bar-content-after': () => h(NolebaseEnhancedReadabilitiesMenu),
       // 为较窄的屏幕（通常是小于 iPad Mini）添加阅读增强菜单
       'nav-screen-content-after': () => h(NolebaseEnhancedReadabilitiesScreenMenu),
+      'layout-bottom': () => h(BackToTopButton),
     })
   },
   enhanceApp({ app }) {
@@ -63,10 +59,6 @@ export default {
     app.component('MediumLinkCard', MediumLinkCard)
     app.component('FileTree', FileTree)
     app.component('StepperContainerWrapper', StepperContainerWrapper)
-    app.component('ImageGroup', ImageGroup)
     app.use(NolebaseInlineLinkPreviewPlugin)
-    BackToTopButton(app, {
-      progressColor: '#3451b2',
-    })
   },
 } satisfies Theme

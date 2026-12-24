@@ -185,12 +185,6 @@ importers:
 
   .:
     dependencies:
-      '@miletorix/vitepress-back-to-top-button':
-        specifier: ^1.0.3
-        version: 1.0.3(vitepress@2.0.0-alpha.21(@types/node@26.6.12)(jiti@2.7.0)(less@4.9.1)(postcss@8.5.26)(yaml@2.9.1))(vue@3.5.48)
-      '@miletorix/vitepress-image-group':
-        specifier: ^1.1.5
-        version: 1.1.5(vue@3.5.48)
       '@types/node':
         specifier: ^26.4.1
         version: 26.6.12
@@ -343,17 +337,6 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
-
-  '@miletorix/vitepress-back-to-top-button@1.0.3':
-    resolution: {integrity: sha512-TFmLXOrHXKB/e75XS/mQTSAIx5YzCESYVrJIyg2Qbudkxi0RTueOQny0CVBui9hmMJSh6oxdZbLrENN/OZLD/Q==}
-    peerDependencies:
-      vitepress: ^1.6.3
-      vue: ^3.0.0
-
-  '@miletorix/vitepress-image-group@1.1.5':
-    resolution: {integrity: sha512-cfSEmrj92Hgis4Wv0R0RrphLfRMSkgFsr/qjssOI/13TMGrx5Ud/aUyW9Iaxz/VdJLKWRzUx8V72ea1pW4SMHQ==}
-    peerDependencies:
-      vue: ^3.0.0
 
   '@nolebase/markdown-it-bi-directional-links@2.21.1':
     resolution: {integrity: sha512-V2h/uLhLuzneR1SG4TW12sJJraNEuK4wrGN+ZUiwcdT43OGaKVgHQi28+PTtFbbmq/xaXtfaGe2u807oaaK25A==}
@@ -1583,15 +1566,6 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
-
-  '@miletorix/vitepress-back-to-top-button@1.0.3(vitepress@2.0.0-alpha.21(@types/node@26.6.12)(jiti@2.7.0)(less@4.9.1)(postcss@8.5.26)(yaml@2.9.1))(vue@3.5.48)':
-    dependencies:
-      vitepress: 2.0.0-alpha.21(@types/node@26.6.12)(jiti@2.7.0)(less@4.9.1)(postcss@8.5.26)(yaml@2.9.1)
-      vue: 3.5.48
-
-  '@miletorix/vitepress-image-group@1.1.5(vue@3.5.48)':
-    dependencies:
-      vue: 3.5.48
 
   '@nolebase/markdown-it-bi-directional-links@2.21.1(markdown-it@14.3.0)':
     dependencies:
