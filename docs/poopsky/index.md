@@ -5,7 +5,7 @@
 ![空中厕所](/img/title.png)
 
 > [!IMPORTANT] 重要提示
-> 本文档所有内容基于空中厕所最新版 2.3-hotfix1 编写。
+> 本文档所有内容基于空中厕所最新版 2.3.1 编写。
 
 <MediumLinkCard title="Github" desc="代码仓库" href="https://github.com/Altnoir/PoopSkyMod" iconify="simple-icons:github" :external="true"/>
 <MediumLinkCard title="CurseForge" href="https://www.curseforge.com/minecraft/mc-mods/poopsky" iconify="simple-icons:curseforge" iconifyColor="#f1693c" :external="true"/>
